@@ -1,0 +1,5 @@
+backend/config.py
+*.db
+__pycache__/
+*.pyc
+.venv/
